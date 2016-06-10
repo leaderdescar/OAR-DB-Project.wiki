@@ -4,6 +4,6 @@ Logical Model
 
 Physical Model
 
-View Design
+View Designs
 
 Functions Design Pattern
